@@ -6,9 +6,9 @@ A small Pygame arcade game: help the whale shark (the "shork") catch falling fis
 
 Shork! is a single-screen catching game made with Python and pygame-ce. You control a whale shark at the bottom of an underwater scene and move it left and right to catch a fish falling from the top. Each catch adds to the "Fish caught" counter, and a new fish drops from a random spot. If a fish gets past you, the game ends with a "You dropped a fish! Shork is hungry :(" screen.
 
-### Screenshots
+<!-- ### Screenshots
 
-<!-- add screenshots -->
+add screenshots -->
 
 ## Getting Started
 
